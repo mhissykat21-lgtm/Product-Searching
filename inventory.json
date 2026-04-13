@@ -1,0 +1,1106 @@
+[
+    {
+        "name": "CHEESE RING",
+        "qty": 5,
+        "original": 79,
+        "price": 18
+    },
+    {
+        "name": "SNACKU",
+        "qty": 4,
+        "original": 61,
+        "price": 17
+    },
+    {
+        "name": "CLOVER BBQ",
+        "qty": 5,
+        "original": 122,
+        "price": 26
+    },
+    {
+        "name": "CHEEZY SNACK",
+        "qty": 3,
+        "original": 95,
+        "price": 34
+    },
+    {
+        "name": "PW BBQ",
+        "qty": 5,
+        "original": 32,
+        "price": 8
+    },
+    {
+        "name": "CLOVER CHIPS",
+        "qty": 5,
+        "original": 30,
+        "price": 8
+    },
+    {
+        "name": "CLOVER CHEESE",
+        "qty": 5,
+        "original": 122,
+        "price": 26
+    },
+    {
+        "name": "SUPPER CRUNCH CHEESE",
+        "qty": 10,
+        "original": 98,
+        "price": 12
+    },
+    {
+        "name": "WL. ECRHY CHC",
+        "qty": 10,
+        "original": 112,
+        "price": 13
+    },
+    {
+        "name": "SUPPER CRUNCH SWT",
+        "qty": 20,
+        "original": 195,
+        "price": 12
+    },
+    {
+        "name": "SUGO H&S",
+        "qty": 6,
+        "original": 77,
+        "price": 15
+    },
+    {
+        "name": "WL CBFLKS",
+        "qty": 1,
+        "original": 24,
+        "price": 26
+    },
+    {
+        "name": "WL ZSTY CHPE",
+        "qty": 1,
+        "original": 11,
+        "price": 13
+    },
+    {
+        "name": "WL CORN BTS",
+        "qty": 10,
+        "original": 156,
+        "price": 18
+    },
+    {
+        "name": "WL CORNBITS ORG",
+        "qty": 10,
+        "original": 152,
+        "price": 17
+    },
+    {
+        "name": "WL HALO- HALO",
+        "qty": 2,
+        "original": 47,
+        "price": 26
+    },
+    {
+        "name": "WL M-GREENPEAC",
+        "qty": 1,
+        "original": 11,
+        "price": 13
+    },
+    {
+        "name": "WL MNCHRGPS",
+        "qty": 1,
+        "original": 24,
+        "price": 26
+    },
+    {
+        "name": "WL CANTBS-C",
+        "qty": 1,
+        "original": 24,
+        "price": 26
+    },
+    {
+        "name": "HAPPY H&S",
+        "qty": 2,
+        "original": 48,
+        "price": 26
+    },
+    {
+        "name": "HAPPY PNUTS",
+        "qty": 2,
+        "original": 48,
+        "price": 26
+    },
+    {
+        "name": "SUPPER CRUNCH CHIP",
+        "qty": 1,
+        "original": 13,
+        "price": 15
+    },
+    {
+        "name": "WL CRNBTS CHOCO",
+        "qty": 1,
+        "original": 11,
+        "price": 13
+    },
+    {
+        "name": "YUMSHOT",
+        "qty": 1,
+        "original": 19,
+        "price": 21
+    },
+    {
+        "name": "WL CB FLAKES",
+        "qty": 1,
+        "original": 24,
+        "price": 26
+    },
+    {
+        "name": "SUGO PNUTS",
+        "qty": 6,
+        "original": 77,
+        "price": 15
+    },
+    {
+        "name": "WL CHIP SPICY",
+        "qty": 1,
+        "original": 19,
+        "price": 21
+    },
+    {
+        "name": "MYSKYFLAKES",
+        "qty": 2,
+        "original": 135,
+        "price": 70
+    },
+    {
+        "name": "HANSEL",
+        "qty": 10,
+        "original": 59,
+        "price": 8
+    },
+    {
+        "name": "JNJ PRESTO",
+        "qty": 10,
+        "original": 68,
+        "price": 9
+    },
+    {
+        "name": "HANSEL PLANE",
+        "qty": 10,
+        "original": 60,
+        "price": 8
+    },
+    {
+        "name": "NSNBTRCNT",
+        "qty": 10,
+        "original": 39,
+        "price": 6
+    },
+    {
+        "name": "HANSEL MILK",
+        "qty": 10,
+        "original": 61,
+        "price": 8
+    },
+    {
+        "name": "REBISCO WAFFERTIME",
+        "qty": 10,
+        "original": 73,
+        "price": 9
+    },
+    {
+        "name": "CHOCO MOCHO",
+        "qty": 10,
+        "original": 86,
+        "price": 11
+    },
+    {
+        "name": "FBSCO HI-AD",
+        "qty": 10,
+        "original": 62,
+        "price": 8
+    },
+    {
+        "name": "CALCHEESE",
+        "qty": 10,
+        "original": 75,
+        "price": 10
+    },
+    {
+        "name": "RICHEESEWF",
+        "qty": 10,
+        "original": 70,
+        "price": 9
+    },
+    {
+        "name": "RICHOCO",
+        "qty": 10,
+        "original": 70,
+        "price": 9
+    },
+    {
+        "name": "REBISCO CHC",
+        "qty": 10,
+        "original": 59,
+        "price": 8
+    },
+    {
+        "name": "NISSIN WAFFER VANILA",
+        "qty": 20,
+        "original": 54,
+        "price": 5
+    },
+    {
+        "name": "MYSKYFLAKES",
+        "qty": 10,
+        "original": 136,
+        "price": 16
+    },
+    {
+        "name": "REBISCO STREWBERRY",
+        "qty": 10,
+        "original": 61,
+        "price": 8
+    },
+    {
+        "name": "FITA",
+        "qty": 10,
+        "original": 57,
+        "price": 8
+    },
+    {
+        "name": "BINGO",
+        "qty": 10,
+        "original": 64,
+        "price": 8
+    },
+    {
+        "name": "REBISCO CRACKER",
+        "qty": 11,
+        "original": 61,
+        "price": 8
+    },
+    {
+        "name": "OREO",
+        "qty": 12,
+        "original": 73,
+        "price": 8
+    },
+    {
+        "name": "CHOCO-MUCHO",
+        "qty": 10,
+        "original": 74,
+        "price": 9
+    },
+    {
+        "name": "OREO VNL",
+        "qty": 10,
+        "original": 155,
+        "price": 18
+    },
+    {
+        "name": "PRESTO",
+        "qty": 10,
+        "original": 62,
+        "price": 8
+    },
+    {
+        "name": "CLSBR",
+        "qty": 10,
+        "original": 100,
+        "price": 12
+    },
+    {
+        "name": "CLOUD9",
+        "qty": 10,
+        "original": 192,
+        "price": 21
+    },
+    {
+        "name": "CHPYCHIP",
+        "qty": 2,
+        "original": 50,
+        "price": 27
+    },
+    {
+        "name": "PTS R. HOBBQ",
+        "qty": 2,
+        "original": 32,
+        "price": 18
+    },
+    {
+        "name": "PIC A",
+        "qty": 2,
+        "original": 70,
+        "price": 37
+    },
+    {
+        "name": "NOVA M",
+        "qty": 2,
+        "original": 70,
+        "price": 37
+    },
+    {
+        "name": "CHIPPY BBQ",
+        "qty": 9,
+        "original": 56,
+        "price": 8
+    },
+    {
+        "name": "MR.CHIP& CHEESE",
+        "qty": 2,
+        "original": 47,
+        "price": 26
+    },
+    {
+        "name": "CHIPPY BBQ",
+        "qty": 2,
+        "original": 50,
+        "price": 27
+    },
+    {
+        "name": "PTS S-CRMO",
+        "qty": 2,
+        "original": 15,
+        "price": 10
+    },
+    {
+        "name": "GG TRTILLS BBQ",
+        "qty": 5,
+        "original": 38,
+        "price": 10
+    },
+    {
+        "name": "PTS  CHEESE",
+        "qty": 2,
+        "original": 68,
+        "price": 36
+    },
+    {
+        "name": "GG TRTILLOS CHIP",
+        "qty": 3,
+        "original": 75,
+        "price": 27
+    },
+    {
+        "name": "GG TORTILLOS  BBQ",
+        "qty": 1,
+        "original": 25,
+        "price": 27
+    },
+    {
+        "name": "BMATCH POTATO CHEESE",
+        "qty": 3,
+        "original": 52,
+        "price": 19
+    },
+    {
+        "name": "PTS S- CRM",
+        "qty": 1,
+        "original": 34,
+        "price": 36
+    },
+    {
+        "name": "RIBBED S V",
+        "qty": 2,
+        "original": 30,
+        "price": 17
+    },
+    {
+        "name": "RINBEE CHEESESTICK",
+        "qty": 5,
+        "original": 33,
+        "price": 9
+    },
+    {
+        "name": "OISHI PC SPICY",
+        "qty": 5,
+        "original": 33,
+        "price": 9
+    },
+    {
+        "name": "OISHI SWEET",
+        "qty": 5,
+        "original": 32,
+        "price": 8
+    },
+    {
+        "name": "DINGDONG",
+        "qty": 5,
+        "original": 104,
+        "price": 23
+    },
+    {
+        "name": "NAGARAYA ADOBO",
+        "qty": 5,
+        "original": 104,
+        "price": 23
+    },
+    {
+        "name": "NAGARAYA GARLIC",
+        "qty": 5,
+        "original": 104,
+        "price": 23
+    },
+    {
+        "name": "NAGARAY BBQ",
+        "qty": 5,
+        "original": 104,
+        "price": 23
+    },
+    {
+        "name": "SWEET CORN",
+        "qty": 5,
+        "original": 80,
+        "price": 18
+    },
+    {
+        "name": "DINGDONG SNACK",
+        "qty": 5,
+        "original": 104,
+        "price": 23
+    },
+    {
+        "name": "DINGDONG",
+        "qty": 5,
+        "original": 104,
+        "price": 23
+    },
+    {
+        "name": "NAGARAYA BUTTER",
+        "qty": 5,
+        "original": 104,
+        "price": 23
+    },
+    {
+        "name": "NAGARAYA H&S",
+        "qty": 5,
+        "original": 104,
+        "price": 23
+    },
+    {
+        "name": "NISSIN RAMEN",
+        "qty": 5,
+        "original": 67,
+        "price": 15
+    },
+    {
+        "name": "PAY CHX",
+        "qty": 5,
+        "original": 37,
+        "price": 9
+    },
+    {
+        "name": "NISSIN M-C",
+        "qty": 2,
+        "original": 44,
+        "price": 24
+    },
+    {
+        "name": "NISSIN M-C HCSF",
+        "qty": 4,
+        "original": 38,
+        "price": 12
+    },
+    {
+        "name": "NISSIN M-C GLLO",
+        "qty": 2,
+        "original": 44,
+        "price": 24
+    },
+    {
+        "name": "NISSIN M-CP SPICY",
+        "qty": 2,
+        "original": 44,
+        "price": 24
+    },
+    {
+        "name": "LM INSTA CHICKEN",
+        "qty": 1,
+        "original": 52,
+        "price": 54
+    },
+    {
+        "name": "LM I-M SHTBF",
+        "qty": 1,
+        "original": 62,
+        "price": 64
+    },
+    {
+        "name": "KOPIKO BLANCA",
+        "qty": 12,
+        "original": 271,
+        "price": 25
+    },
+    {
+        "name": "KOPIKO BROWN",
+        "qty": 12,
+        "original": 136,
+        "price": 13
+    },
+    {
+        "name": "KOPIKO BLACK",
+        "qty": 12,
+        "original": 136,
+        "price": 13
+    },
+    {
+        "name": "BEARBRAND  PMD",
+        "qty": 2,
+        "original": 112,
+        "price": 58
+    },
+    {
+        "name": "NESCAFE",
+        "qty": 12,
+        "original": 176,
+        "price": 17
+    },
+    {
+        "name": "OVALTME",
+        "qty": 12,
+        "original": 61,
+        "price": 7
+    },
+    {
+        "name": "NESCAFE ORG.",
+        "qty": 12,
+        "original": 119,
+        "price": 12
+    },
+    {
+        "name": "BIRCHTREE",
+        "qty": 24,
+        "original": 185,
+        "price": 10
+    },
+    {
+        "name": "LM G-C M-STN",
+        "qty": 2,
+        "original": 52,
+        "price": 28
+    },
+    {
+        "name": "LM G-C MN BLL",
+        "qty": 4,
+        "original": 99,
+        "price": 27
+    },
+    {
+        "name": "PYLS XB",
+        "qty": 12,
+        "original": 53,
+        "price": 6
+    },
+    {
+        "name": "LM INSTA BEEF",
+        "qty": 12,
+        "original": 52,
+        "price": 6
+    },
+    {
+        "name": "PANCIT CANTON CALAMANSI",
+        "qty": 12,
+        "original": 86,
+        "price": 9
+    },
+    {
+        "name": "OVERLOAD STRBBRY",
+        "qty": 10,
+        "original": 85,
+        "price": 11
+    },
+    {
+        "name": "WHATTATOPS CHOCO",
+        "qty": 10,
+        "original": 81,
+        "price": 10
+    },
+    {
+        "name": "CHEESE CAKE",
+        "qty": 10,
+        "original": 76,
+        "price": 10
+    },
+    {
+        "name": "NESTEA LEMON",
+        "qty": 12,
+        "original": 199,
+        "price": 19
+    },
+    {
+        "name": "OVERLOAD BF",
+        "qty": 10,
+        "original": 85,
+        "price": 11
+    },
+    {
+        "name": "DOWEE DONUT",
+        "qty": 10,
+        "original": 183,
+        "price": 20
+    },
+    {
+        "name": "NESTEA APPLE",
+        "qty": 12,
+        "original": 240,
+        "price": 22
+    },
+    {
+        "name": "LAVA CAKE",
+        "qty": 10,
+        "original": 98,
+        "price": 12
+    },
+    {
+        "name": "LS LAVA CAKE",
+        "qty": 10,
+        "original": 79,
+        "price": 10
+    },
+    {
+        "name": "FUDGEBAR",
+        "qty": 10,
+        "original": 79,
+        "price": 10
+    },
+    {
+        "name": "QUAKE",
+        "qty": 10,
+        "original": 85,
+        "price": 10
+    },
+    {
+        "name": "GREAT TASTE",
+        "qty": 12,
+        "original": 122,
+        "price": 12
+    },
+    {
+        "name": "GREAT TASTE CREAM",
+        "qty": 12,
+        "original": 150,
+        "price": 14
+    },
+    {
+        "name": "NESCAFE CREAMY WHITE",
+        "qty": 12,
+        "original": 92,
+        "price": 10
+    },
+    {
+        "name": "WL BRQUILLS",
+        "qty": 10,
+        "original": 124,
+        "price": 14
+    },
+    {
+        "name": "STICK O STREWBERRY",
+        "qty": 52,
+        "original": 83,
+        "price": 4
+    },
+    {
+        "name": "STICK O CHOCO",
+        "qty": 52,
+        "original": 83,
+        "price": 4
+    },
+    {
+        "name": "TANG",
+        "qty": 12,
+        "original": 231,
+        "price": 21
+    },
+    {
+        "name": "TANG ORANGE",
+        "qty": 12,
+        "original": 231,
+        "price": 21
+    },
+    {
+        "name": "PAPA B KETCHUP",
+        "qty": 2,
+        "original": 50,
+        "price": 27
+    },
+    {
+        "name": "UFC B- KETCHUP",
+        "qty": 2,
+        "original": 64,
+        "price": 34
+    },
+    {
+        "name": "MANG TOMAS",
+        "qty": 2,
+        "original": 74,
+        "price": 39
+    },
+    {
+        "name": "MAX LEMON",
+        "qty": 1,
+        "original": 40,
+        "price": 42
+    },
+    {
+        "name": "MENTOS",
+        "qty": 2,
+        "original": 85,
+        "price": 44
+    },
+    {
+        "name": "SNOW BEAR",
+        "qty": 1,
+        "original": 125,
+        "price": 127
+    },
+    {
+        "name": "MENTOS STREWBERRY",
+        "qty": 1,
+        "original": 43,
+        "price": 45
+    },
+    {
+        "name": "FRES",
+        "qty": 1,
+        "original": 42,
+        "price": 44
+    },
+    {
+        "name": "FRES CHERRY",
+        "qty": 1,
+        "original": 42,
+        "price": 44
+    },
+    {
+        "name": "FRES APPLE",
+        "qty": 1,
+        "original": 42,
+        "price": 44
+    },
+    {
+        "name": "MENTOS MINT",
+        "qty": 1,
+        "original": 43,
+        "price": 45
+    },
+    {
+        "name": "MENTOS FRUIT",
+        "qty": 1,
+        "original": 42,
+        "price": 44
+    },
+    {
+        "name": "MAX MENTHOL",
+        "qty": 1,
+        "original": 42,
+        "price": 44
+    },
+    {
+        "name": "FRUTOS CANDY",
+        "qty": 1,
+        "original": 37,
+        "price": 39
+    },
+    {
+        "name": "FRES GRAPE",
+        "qty": 1,
+        "original": 42,
+        "price": 44
+    },
+    {
+        "name": "MAX CHERRY",
+        "qty": 1,
+        "original": 42,
+        "price": 44
+    },
+    {
+        "name": "XO COFFE",
+        "qty": 1,
+        "original": 42,
+        "price": 44
+    },
+    {
+        "name": "LIPPS POPS",
+        "qty": 1,
+        "original": 24,
+        "price": 26
+    },
+    {
+        "name": "NESCAFE CLASSIC",
+        "qty": 12,
+        "original": 130,
+        "price": 13
+    },
+    {
+        "name": "GCMSFSRP",
+        "qty": 2,
+        "original": 52,
+        "price": 28
+    },
+    {
+        "name": "CHARMEE DRY",
+        "qty": 10,
+        "original": 26,
+        "price": 5
+    },
+    {
+        "name": "SISTERS",
+        "qty": 10,
+        "original": 27,
+        "price": 5
+    },
+    {
+        "name": "MODESS",
+        "qty": 10,
+        "original": 81,
+        "price": 10
+    },
+    {
+        "name": "HAPPY B PANTS LARGE",
+        "qty": 1,
+        "original": 188,
+        "price": 190
+    },
+    {
+        "name": "HAPPY PANTS MEDIUM",
+        "qty": 1,
+        "original": 168,
+        "price": 170
+    },
+    {
+        "name": "DOWNYY GB",
+        "qty": 12,
+        "original": 105,
+        "price": 11
+    },
+    {
+        "name": "DOWNY FS",
+        "qty": 48,
+        "original": 420,
+        "price": 11
+    },
+    {
+        "name": "SURF  F",
+        "qty": 24,
+        "original": 172,
+        "price": 9
+    },
+    {
+        "name": "CALLA",
+        "qty": 12,
+        "original": 69,
+        "price": 8
+    },
+    {
+        "name": "TIDE GR",
+        "qty": 12,
+        "original": 67,
+        "price": 8
+    },
+    {
+        "name": "COLGATE",
+        "qty": 12,
+        "original": 63,
+        "price": 7
+    },
+    {
+        "name": "TIDE POWDER",
+        "qty": 12,
+        "original": 125,
+        "price": 12
+    },
+    {
+        "name": "SURF POWDER",
+        "qty": 12,
+        "original": 88,
+        "price": 9
+    },
+    {
+        "name": "BREEZE",
+        "qty": 12,
+        "original": 85,
+        "price": 9
+    },
+    {
+        "name": "ARIEL POWDER",
+        "qty": 12,
+        "original": 124,
+        "price": 12
+    },
+    {
+        "name": "ARIELF",
+        "qty": 12,
+        "original": 87,
+        "price": 9
+    },
+    {
+        "name": "PANTEEN",
+        "qty": 24,
+        "original": 76,
+        "price": 5
+    },
+    {
+        "name": "COLGATE",
+        "qty": 24,
+        "original": 200,
+        "price": 10
+    },
+    {
+        "name": "DOVE SHAMPOO",
+        "qty": 12,
+        "original": 99,
+        "price": 10
+    },
+    {
+        "name": "KERATINN",
+        "qty": 12,
+        "original": 150,
+        "price": 14
+    },
+    {
+        "name": "DOVE SHAMPOO",
+        "qty": 12,
+        "original": 66,
+        "price": 8
+    },
+    {
+        "name": "CREAM SILK PINK",
+        "qty": 24,
+        "original": 154,
+        "price": 8
+    },
+    {
+        "name": "COLGATE",
+        "qty": 12,
+        "original": 207,
+        "price": 19
+    },
+    {
+        "name": "KERATIN LUXX",
+        "qty": 12,
+        "original": 75,
+        "price": 8
+    },
+    {
+        "name": "VITA KERATIN",
+        "qty": 12,
+        "original": 73,
+        "price": 8
+    },
+    {
+        "name": "SIMPLY G",
+        "qty": 2,
+        "original": 155,
+        "price": 80
+    },
+    {
+        "name": "PALMOLIVE SHAMPOO",
+        "qty": 36,
+        "original": 204,
+        "price": 8
+    },
+    {
+        "name": "SUNSILK",
+        "qty": 24,
+        "original": 135,
+        "price": 8
+    },
+    {
+        "name": "CREAM SILK  BLUE",
+        "qty": 12,
+        "original": 100,
+        "price": 10
+    },
+    {
+        "name": "CREAM SILK GREEN",
+        "qty": 12,
+        "original": 72,
+        "price": 8
+    },
+    {
+        "name": "PANTEEN CONDITIONER",
+        "qty": 12,
+        "original": 88,
+        "price": 9
+    },
+    {
+        "name": "CLEAR",
+        "qty": 12,
+        "original": 72,
+        "price": 8
+    },
+    {
+        "name": "CREAM SILK REPAIR",
+        "qty": 12,
+        "original": 82,
+        "price": 9
+    },
+    {
+        "name": "BIODERM",
+        "qty": 6,
+        "original": 102,
+        "price": 19
+    },
+    {
+        "name": "REJOICE",
+        "qty": 12,
+        "original": 91,
+        "price": 10
+    },
+    {
+        "name": "PANTEEN SHAMPO",
+        "qty": 12,
+        "original": 83,
+        "price": 9
+    },
+    {
+        "name": "CREAM SILK HAIR FALL",
+        "qty": 12,
+        "original": 110,
+        "price": 11
+    },
+    {
+        "name": "REXONA",
+        "qty": 12,
+        "original": 90,
+        "price": 10
+    },
+    {
+        "name": "CLOSE UP GREEN",
+        "qty": 24,
+        "original": 192,
+        "price": 10
+    },
+    {
+        "name": "SAFEGUARD",
+        "qty": 21,
+        "original": 360,
+        "price": 19
+    },
+    {
+        "name": "SILKA PAPAYA",
+        "qty": 12,
+        "original": 195,
+        "price": 18
+    },
+    {
+        "name": "SAFEGUARD BAR",
+        "qty": 2,
+        "original": 268,
+        "price": 136
+    },
+    {
+        "name": "SAFEGUARD BAR",
+        "qty": 2,
+        "original": 96,
+        "price": 50
+    },
+    {
+        "name": "SAFEGUARD PURE WHITE",
+        "qty": 1,
+        "original": 50,
+        "price": 52
+    },
+    {
+        "name": "KOJIC",
+        "qty": 1,
+        "original": 100,
+        "price": 102
+    }
+]
